@@ -1,44 +1,51 @@
 # Subscription Cohort Insights
 
-A cohort analysis that turns generated subscription histories into monthly retention and recurring-revenue tables.
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Cohort%20Analysis-150458)
+![NumPy](https://img.shields.io/badge/NumPy-Simulation-013243)
 
-**Stack:** Python ? pandas ? cohort analysis ? SaaS metrics
+A synthetic subscription analytics project that calculates cohort retention and monthly recurring revenue.
 
-## Features
+## What this project demonstrates
 
-- Simulates signup month, plan price and account activity.
-- Measures retention by cohort age.
-- Summarizes recurring revenue by calendar month.
-- Uses a fixed seed so the example is repeatable.
+- Synthetic account-history generation
+- Signup cohort assignment
+- Cohort age calculation
+- Retention pivot-table analysis
+- Monthly recurring revenue aggregation
+- Reproducible seeded examples
 
-## Method
+## Cohort pipeline
 
-An account is counted active in a month when its generated subscription remains active. Cohort retention divides active accounts by accounts in that cohort's first month.
+```text
+Synthetic account histories
+        |
+        +-- Signup month
+        +-- Plan price
+        `-- Monthly active status
+                |
+                v
+Retention matrix + MRR totals
+```
 
 ## Run locally
 
-```bash
+```powershell
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+.venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
 ```
 
-## Data
+## Project structure
 
-Account histories and prices are simulated locally when the script runs.
+```text
+subscription-cohort-insights/
+|-- main.py
+|-- requirements.txt
+`-- README.md
+```
 
 ## Limitations
 
-The retention pattern is deliberately synthetic and should not be used to forecast a real subscription business.
-
-## Repository layout
-
-```text
-.
-??? main.py
-??? requirements.txt
-??? LICENSE
-??? README.md
-```
+The account histories and churn patterns are simulated. Metrics do not represent a real subscription business and should not be used for forecasting or investment decisions.
